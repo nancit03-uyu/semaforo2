@@ -13,8 +13,8 @@ This design consists of two traffic lights; when one is green, the other is red
 
 ## How to test
 
-Explain how to use your project
+To test tthe design in wowki, start the simulation and toggle the four input DIP switches through all possible 4-bit binary combinations. Observe the output pins and the 7 segments display to verify that the outputs match the expected truth table for each input state 
 
 ## External hardware
 
-Two LEDs
+None
